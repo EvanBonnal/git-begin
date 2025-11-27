@@ -8,3 +8,11 @@ git push -u origin main
 
 commande pull:
 git pull origin main
+
+commande créer branch et switch branch:
+git branch 
+git checkout add-create-branch-command
+
+ou
+
+git checkout -b add-create-branch-command (créer et switch de branch)
