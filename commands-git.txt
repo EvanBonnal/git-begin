@@ -1,0 +1,5 @@
+git clone https://github.com/EvanBonnal/git-begin.git
+
+git push
+git push --all
+git push -u origin main
