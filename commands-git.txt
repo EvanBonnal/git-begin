@@ -1,5 +1,10 @@
+commande clone:
 git clone https://github.com/EvanBonnal/git-begin.git
 
+3 commande push:
 git push
-git push --all
+git push --force origin main
 git push -u origin main
+
+commande pull:
+git pull origin main
